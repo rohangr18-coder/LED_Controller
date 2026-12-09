@@ -1,0 +1,6 @@
+{
+  "name": "Linux LED Controller",
+  "description": "Interactive browser-based educational simulation of LED control using a Linux character device driver for an Operating Systems mini-project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
