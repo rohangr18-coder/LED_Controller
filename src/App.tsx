@@ -430,7 +430,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#080D1A] text-slate-100">
+    <div className="min-h-screen bg-white text-slate-900">
       <Sidebar
         activeSection={activeSection}
         onNavigate={handleNavigate}
@@ -503,7 +503,7 @@ export default function App() {
           </div>
         </main>
 
-        <footer className="border-t border-slate-800/80 px-4 py-6 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
+        <footer className="border-t border-slate-200 px-4 py-6 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
           Linux LED Controller · Operating Systems Mini Project · Browser-Based Educational Simulation
         </footer>
       </div>

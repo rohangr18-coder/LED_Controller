@@ -62,38 +62,38 @@ export function HowItWorksDiagram({ledState}: HowItWorksDiagramProps) {
   return (
     <section
       aria-labelledby="how-it-works-heading"
-      className="rounded-xl border border-slate-800/90 bg-[#0F172A]/90 p-6 sm:p-8"
+      className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8"
     >
       <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h2
             id="how-it-works-heading"
-            className="font-display text-lg font-semibold tracking-tight text-white"
+            className="font-display text-lg font-semibold tracking-tight text-slate-900"
           >
             How It Works
           </h2>
-          <p className="mt-1 text-sm text-slate-400">
+          <p className="mt-1 text-sm text-slate-600">
             End-to-end architecture path from user interaction to simulated LED hardware
           </p>
         </div>
-        <span className="font-mono text-xs text-slate-400">
+        <span className="font-mono text-xs text-slate-500">
           Simulated Architecture Diagram
         </span>
       </div>
 
       {/* Privilege Boundary Legend */}
       <div className="mt-6 grid grid-cols-1 gap-3 text-xs sm:grid-cols-3">
-        <div className="rounded-lg border border-slate-800/80 bg-[#0B1222] px-4 py-2.5">
-          <span className="font-medium text-slate-200">User Space (Steps 01–02)</span>
-          <span className="block text-slate-400">Unprivileged application execution</span>
+        <div className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5">
+          <span className="font-medium text-slate-900">User Space (Steps 01–02)</span>
+          <span className="block text-slate-600">Unprivileged application execution</span>
         </div>
-        <div className="rounded-lg border border-slate-800/80 bg-[#0B1222] px-4 py-2.5">
-          <span className="font-medium text-sky-300">System Call Boundary (Step 03)</span>
-          <span className="block text-slate-400">Controlled transition to kernel mode</span>
+        <div className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5">
+          <span className="font-medium text-sky-700">System Call Boundary (Step 03)</span>
+          <span className="block text-slate-600">Controlled transition to kernel mode</span>
         </div>
-        <div className="rounded-lg border border-slate-800/80 bg-[#0B1222] px-4 py-2.5">
-          <span className="font-medium text-emerald-300">Kernel & Virtual Output (Steps 04–05)</span>
-          <span className="block text-slate-400">Simulated driver logic and LED register</span>
+        <div className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5">
+          <span className="font-medium text-emerald-700">Kernel & Virtual Output (Steps 04–05)</span>
+          <span className="block text-slate-600">Simulated driver logic and LED register</span>
         </div>
       </div>
 
@@ -106,29 +106,29 @@ export function HowItWorksDiagram({ledState}: HowItWorksDiagramProps) {
               <div
                 className={`flex flex-1 flex-col justify-between rounded-lg border p-4 transition-colors duration-200 ${
                   block.highlight
-                    ? 'border-emerald-500/60 bg-emerald-500/10'
-                    : 'border-slate-800 bg-[#0B1222]'
+                    ? 'border-emerald-400 bg-emerald-50'
+                    : 'border-slate-200 bg-slate-50'
                 }`}
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-xs font-semibold tabular-nums text-slate-400">
+                  <span className="font-mono text-xs font-semibold tabular-nums text-slate-500">
                     {block.step}
                   </span>
                   <Icon
                     className={`h-4 w-4 shrink-0 ${
-                      block.highlight ? 'text-emerald-400' : 'text-slate-400'
+                      block.highlight ? 'text-emerald-600' : 'text-slate-400'
                     }`}
                     aria-hidden="true"
                   />
                 </div>
                 <div className="mt-3">
-                  <h3 className="font-display text-base font-semibold text-white">
+                  <h3 className="font-display text-base font-semibold text-slate-900">
                     {block.title}
                   </h3>
-                  <p className="mt-0.5 text-xs font-medium text-slate-400">
+                  <p className="mt-0.5 text-xs font-medium text-slate-500">
                     {block.layer}
                   </p>
-                  <p className="mt-2 text-xs leading-relaxed text-slate-300">
+                  <p className="mt-2 text-xs leading-relaxed text-slate-600">
                     {block.detail}
                   </p>
                 </div>
@@ -137,7 +137,7 @@ export function HowItWorksDiagram({ledState}: HowItWorksDiagramProps) {
               {index < blocks.length - 1 && (
                 <div
                   aria-hidden="true"
-                  className="flex shrink-0 items-center justify-center py-0.5 text-slate-500 xl:px-1 xl:py-0"
+                  className="flex shrink-0 items-center justify-center py-0.5 text-slate-400 xl:px-1 xl:py-0"
                 >
                   <ArrowDown className="h-4 w-4 xl:hidden" />
                   <ArrowRight className="hidden h-4 w-4 xl:block" />

@@ -37,32 +37,32 @@ export function HelpInstructionsSection() {
   return (
     <section
       aria-labelledby="help-guide-heading"
-      className="rounded-xl border border-slate-800/90 bg-[#0F172A]/90 p-6 sm:p-8"
+      className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8"
     >
       <div className="flex items-center gap-2">
-        <HelpCircle className="h-4 w-4 text-emerald-400" aria-hidden="true" />
+        <HelpCircle className="h-4 w-4 text-emerald-600" aria-hidden="true" />
         <h2
           id="help-guide-heading"
-          className="font-display text-lg font-semibold tracking-tight text-white"
+          className="font-display text-lg font-semibold tracking-tight text-slate-900"
         >
           Help and Instructions
         </h2>
       </div>
-      <p className="mt-1 text-sm text-slate-400">
+      <p className="mt-1 text-sm text-slate-600">
         Step-by-step guide to operating and demonstrating the simulation
       </p>
 
-      <ol className="mt-6 divide-y divide-slate-800/80 rounded-lg border border-slate-800/80 bg-[#0B1222]">
+      <ol className="mt-6 divide-y divide-slate-200 rounded-lg border border-slate-200 bg-slate-50">
         {INSTRUCTIONS.map((item) => (
           <li key={item.step} className="flex gap-4 p-4 sm:p-5">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-slate-700 bg-slate-900 font-mono text-xs font-semibold tabular-nums text-emerald-400">
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-slate-200 bg-white font-mono text-xs font-semibold tabular-nums text-emerald-700">
               {item.step}
             </span>
             <div>
-              <h3 className="font-display text-sm font-semibold text-white">
+              <h3 className="font-display text-sm font-semibold text-slate-900">
                 {item.title}
               </h3>
-              <p className="mt-1 text-sm leading-relaxed text-slate-400">
+              <p className="mt-1 text-sm leading-relaxed text-slate-600">
                 {item.description}
               </p>
             </div>
@@ -71,14 +71,14 @@ export function HelpInstructionsSection() {
       </ol>
 
       {/* Educational Simulation Accuracy Notice */}
-      <div className="mt-6 flex items-start gap-3 rounded-lg border border-slate-800 bg-slate-900/50 p-4 text-xs leading-relaxed text-slate-300">
-        <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" aria-hidden="true" />
+      <div className="mt-6 flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50 p-4 text-xs leading-relaxed text-slate-600">
+        <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-600" aria-hidden="true" />
         <div>
-          <p className="font-semibold text-white">
+          <p className="font-semibold text-slate-900">
             Browser-Based Educational Simulation Notice
           </p>
-          <p className="mt-1 text-slate-400">
-            All device driver actions, character device paths (<code className="font-mono text-slate-300">/dev/virtual_led</code>), kernel module names (<code className="font-mono text-slate-300">led_driver</code>), system calls, and <code className="font-mono text-slate-300">dmesg</code> logs shown here are software simulations running locally in browser state. No real Linux kernel module is loaded, and no physical GPIO pins or OS syscalls are executed.
+          <p className="mt-1 text-slate-600">
+            All device driver actions, character device paths (<code className="font-mono font-medium text-slate-800">/dev/virtual_led</code>), kernel module names (<code className="font-mono font-medium text-slate-800">led_driver</code>), system calls, and <code className="font-mono font-medium text-slate-800">dmesg</code> logs shown here are software simulations running locally in browser state. No real Linux kernel module is loaded, and no physical GPIO pins or OS syscalls are executed.
           </p>
         </div>
       </div>

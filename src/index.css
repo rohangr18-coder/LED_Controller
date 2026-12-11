@@ -10,7 +10,7 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    color-scheme: dark;
+    color-scheme: light;
   }
 
   h1, h2, h3, h4 {
@@ -23,18 +23,18 @@
   }
 }
 
-/* Subtle custom dark scrollbar for terminal and table viewports */
+/* Subtle custom light scrollbar for terminal and table viewports */
 .terminal-scroll::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
 .terminal-scroll::-webkit-scrollbar-track {
-  background: rgba(15, 23, 42, 0.4);
+  background: rgba(241, 245, 249, 0.8);
 }
 
 .terminal-scroll::-webkit-scrollbar-thumb {
-  background: rgba(71, 85, 105, 0.6);
+  background: rgba(148, 163, 184, 0.6);
   border-radius: 9999px;
 }
 

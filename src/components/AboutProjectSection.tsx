@@ -37,18 +37,18 @@ export function AboutProjectSection() {
   return (
     <section
       aria-labelledby="about-project-heading"
-      className="rounded-xl border border-slate-800/90 bg-[#0F172A]/90 p-6 sm:p-8"
+      className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8"
     >
       <div className="flex items-center gap-2">
-        <BookOpen className="h-4 w-4 text-emerald-400" aria-hidden="true" />
+        <BookOpen className="h-4 w-4 text-emerald-600" aria-hidden="true" />
         <h2
           id="about-project-heading"
-          className="font-display text-lg font-semibold tracking-tight text-white"
+          className="font-display text-lg font-semibold tracking-tight text-slate-900"
         >
           About Project
         </h2>
       </div>
-      <p className="mt-1 text-sm text-slate-400">
+      <p className="mt-1 text-sm text-slate-600">
         Core Operating Systems concepts demonstrated in this mini-project
       </p>
 
@@ -56,15 +56,15 @@ export function AboutProjectSection() {
         {OS_CONCEPTS.map((concept) => (
           <article
             key={concept.number}
-            className="rounded-lg border border-slate-800/80 bg-[#0B1222] p-5"
+            className="rounded-lg border border-slate-200 bg-slate-50 p-5"
           >
-            <p className="font-mono text-xs font-semibold tabular-nums text-emerald-400">
+            <p className="font-mono text-xs font-semibold tabular-nums text-emerald-700">
               {concept.number}
             </p>
-            <h3 className="mt-1.5 font-display text-base font-semibold text-white">
+            <h3 className="mt-1.5 font-display text-base font-semibold text-slate-900">
               {concept.title}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-400">
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
               {concept.body}
             </p>
           </article>
